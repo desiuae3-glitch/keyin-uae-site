@@ -1,0 +1,52 @@
+keyword,monthly_volume_uae,cpc_usd,competition,competition_index,intent,cluster,seo_priority,notes
+jewelry case lock,10,0.19,HIGH,100,transactional,exact,P3,Exact match — secondary on use-case page only
+jewellery case lock,10,0.19,HIGH,100,transactional,exact,P3,UK spelling; same cluster
+jewelry showcase lock,,,n/a,,n/a,exact,skip,No measurable UAE Ads volume
+jewellery showcase lock,,,n/a,,n/a,exact,skip,No measurable UAE Ads volume
+jewelry showroom lock,,,n/a,,n/a,exact,skip,No measurable UAE Ads volume
+jewellery showroom lock,,,n/a,,n/a,exact,skip,No measurable UAE Ads volume
+showcase lock,10,0.04,HIGH,100,transactional,exact,P3,Closest product phrasing; micro volume
+display case lock,10,1.25,HIGH,75,transactional,exact,P3,Higher CPC; rare searches
+display case with lock,10,1.25,HIGH,75,transactional,exact,P3,Synonym of display case lock
+jewelry cabinet lock,10,0.6,HIGH,80,transactional,exact,P3,Bridge phrase
+jewellery cabinet lock,10,0.6,HIGH,80,transactional,exact,P3,UK spelling
+jewelry display case with lock,10,,HIGH,,transactional,exact,P3,Long-tail use-case
+glass jewelry display case with lock,10,,,transactional,exact,P3,Long-tail
+acrylic display case lock,10,,HIGH,,transactional,exact,P3,Long-tail
+glass cabinet lock,30,0.2,HIGH,100,transactional,display-adjacent,P2,Best display-adjacent volume
+lock for glass cabinet,30,0.2,HIGH,,transactional,display-adjacent,P2,Synonym
+digital cabinet lock,30,0.51,HIGH,100,transactional,electronic,P2,Electronic product angle
+electronic cabinet lock,10,5.41,HIGH,79,transactional,electronic,P2,High CPC; smart lock angle
+rfid cabinet lock,10,3.57,HIGH,94,transactional,electronic,P2,RFID for showrooms
+keyless cabinet lock,10,0.08,HIGH,100,transactional,electronic,P3,Low volume
+smart cabinet lock,30,0.58,HIGH,,transactional,electronic,P2,From suggestions
+cabinet lock,720,0.25,HIGH,100,transactional,commercial-core,P1,Primary pillar keyword
+lock for cabinet,720,0.25,HIGH,,transactional,commercial-core,P1,Same cluster as cabinet lock
+drawer lock,720,0.26,HIGH,100,transactional,commercial-core,P1,Sibling category
+cupboard lock,590,0.27,HIGH,100,transactional,commercial-core,P1,Strong UAE phrasing
+glass door lock,480,0.18,HIGH,100,transactional,commercial-core,P1,Showroom glass / sliding cases
+cam lock,320,0.43,HIGH,100,transactional,commercial-core,P1,Hardware type for showcases
+locker lock,170,0.24,HIGH,100,transactional,related,P2,Retail storage related
+wardrobe lock,140,0.33,HIGH,100,transactional,related,P2,Furniture lock cluster
+cabinet door lock,110,0.17,HIGH,,transactional,related,P2,Long-tail support
+lock for cabinet door,110,0.17,HIGH,,transactional,related,P2,Synonym
+sliding door lock glass,110,0.14,HIGH,100,transactional,related,P2,Glass showcase sliding doors
+push lock,90,0.17,HIGH,98,transactional,related,P2,Display / furniture push locks
+cabinet lock with key,90,0.15,HIGH,,transactional,related,P2,Mechanical SKU
+cabinet with lock,90,0.57,HIGH,,transactional,related,P2,Broader product search
+storage cabinet lock,50,1.15,HIGH,,transactional,related,P3,Higher CPC niche
+magnetic cabinet lock,40,0.35,HIGH,,transactional,related,P3,Child-safety / magnetic often mixed
+cabinet drawer lock,40,0.1,HIGH,,transactional,related,P3,Drawer + cabinet overlap
+file cabinet lock,30,1.41,HIGH,100,transactional,related,P3,Office intent
+furniture lock,20,0.57,HIGH,100,transactional,related,P3,Broad
+cam lock cabinet,20,0.22,HIGH,,transactional,related,P3,Exact product-type match
+cabinet cam lock,20,0.22,HIGH,,transactional,related,P3,Synonym
+display cabinet lock,10,0.73,HIGH,100,transactional,exact,P3,Micro volume
+display lock,10,,MEDIUM,38,transactional,exact,P3,Vague; low priority
+jewelry lock,10,0.28,HIGH,100,transactional,exact,P3,Ambiguous
+jewellery lock,10,0.28,HIGH,100,transactional,exact,P3,Ambiguous
+jewelry lock box,170,0.89,HIGH,100,transactional,AVOID,skip,Consumer jewelry BOXES — wrong intent
+jewelry box with lock,170,0.89,HIGH,100,transactional,AVOID,skip,Consumer jewelry BOXES — wrong intent
+jewelry box lock,170,0.89,HIGH,100,transactional,AVOID,skip,Consumer jewelry BOXES — wrong intent
+cam lock fittings,70,0.4,HIGH,,transactional,qualify,P3,May be hose/coupling — qualify on page
+cam lock types,110,0.02,HIGH,,informational,content,P3,Informational content support

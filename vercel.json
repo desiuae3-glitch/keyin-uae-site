@@ -1,0 +1,79 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/blog", "destination": "/api/blog" },
+    { "source": "/blog/category/:slug", "destination": "/api/blog?category=:slug" },
+    { "source": "/blog/author/:slug", "destination": "/api/blog?author=:slug" },
+    { "source": "/blog/tag/:slug", "destination": "/api/blog?tag=:slug" },
+    { "source": "/blog/:slug", "destination": "/api/blog-post?slug=:slug" },
+    { "source": "/sitemap.xml", "destination": "/api/sitemap" },
+    { "source": "/rss.xml", "destination": "/api/rss" }
+  ],
+  "redirects": [
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.keyin.ae" }],
+      "destination": "https://keyin.ae/",
+      "permanent": true
+    },
+    {
+      "source": "/:path+",
+      "has": [{ "type": "host", "value": "www.keyin.ae" }],
+      "destination": "https://keyin.ae/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/keyin-l.html",
+      "destination": "/keyin-l",
+      "permanent": true
+    },
+    {
+      "source": "/keyin-lx.html",
+      "destination": "/keyin-lx",
+      "permanent": true
+    },
+    {
+      "source": "/keyin-ha.html",
+      "destination": "/keyin-ha",
+      "permanent": true
+    },
+    {
+      "source": "/facts.html",
+      "destination": "/facts",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        }
+      ]
+    }
+  ]
+}

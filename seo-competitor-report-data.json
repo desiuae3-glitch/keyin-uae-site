@@ -1,0 +1,591 @@
+{
+  "serp": [
+    {
+      "domain": "ojismart.com",
+      "avg_pos": 1.857,
+      "keywords": 7,
+      "rating": 687,
+      "etv": 370.79,
+      "visibility": 6.4,
+      "type": "Direct install/retail"
+    },
+    {
+      "domain": "amazon.ae",
+      "avg_pos": 4.571,
+      "keywords": 7,
+      "rating": 668,
+      "etv": 258.84,
+      "visibility": 4.5,
+      "type": "Marketplace"
+    },
+    {
+      "domain": "altix.ae",
+      "avg_pos": 14.857,
+      "keywords": 7,
+      "rating": 596,
+      "etv": 69.33,
+      "visibility": 1.5,
+      "type": "Direct UAE retailer"
+    },
+    {
+      "domain": "youtube.com",
+      "avg_pos": 15.286,
+      "keywords": 7,
+      "rating": 593,
+      "etv": 48.11,
+      "visibility": 2.0,
+      "type": "Content/UGC"
+    },
+    {
+      "domain": "securitysupplies.ae",
+      "avg_pos": 20.143,
+      "keywords": 7,
+      "rating": 559,
+      "etv": 18.21,
+      "visibility": 0.5,
+      "type": "Security supplies"
+    },
+    {
+      "domain": "danubehome.com",
+      "avg_pos": 21.714,
+      "keywords": 7,
+      "rating": 548,
+      "etv": 39.73,
+      "visibility": 0.6,
+      "type": "Home retail"
+    },
+    {
+      "domain": "microless.com",
+      "avg_pos": 23.286,
+      "keywords": 7,
+      "rating": 537,
+      "etv": 18.03,
+      "visibility": 0.25,
+      "type": "Electronics retail"
+    },
+    {
+      "domain": "smartluck.ae",
+      "avg_pos": 12.0,
+      "keywords": 6,
+      "rating": 528,
+      "etv": 90.17,
+      "visibility": 2.0,
+      "type": "Direct competitor"
+    },
+    {
+      "domain": "jumbo.ae",
+      "avg_pos": 13.833,
+      "keywords": 6,
+      "rating": 517,
+      "etv": 52.68,
+      "visibility": 1.5,
+      "type": "Retail"
+    },
+    {
+      "domain": "zeki.ae",
+      "avg_pos": 15.0,
+      "keywords": 6,
+      "rating": 510,
+      "etv": 16.24,
+      "visibility": 1.05,
+      "type": "Direct competitor"
+    },
+    {
+      "domain": "aceuae.com",
+      "avg_pos": 18.5,
+      "keywords": 6,
+      "rating": 489,
+      "etv": 197.42,
+      "visibility": 1.4,
+      "type": "Retail"
+    },
+    {
+      "domain": "eand.ae",
+      "avg_pos": 3.8,
+      "keywords": 5,
+      "rating": 481,
+      "etv": 548.01,
+      "visibility": 3.6,
+      "type": "Telco retail"
+    },
+    {
+      "domain": "justcare.tech",
+      "avg_pos": 21.0,
+      "keywords": 6,
+      "rating": 474,
+      "etv": 32.13,
+      "visibility": 0.75,
+      "type": "Direct/smart home"
+    },
+    {
+      "domain": "yalehome.com",
+      "avg_pos": 8.2,
+      "keywords": 5,
+      "rating": 459,
+      "etv": 445.78,
+      "visibility": 2.8,
+      "type": "Global brand"
+    },
+    {
+      "domain": "noon.com",
+      "avg_pos": 13.8,
+      "keywords": 5,
+      "rating": 431,
+      "etv": 34.73,
+      "visibility": 0.95,
+      "type": "Marketplace"
+    },
+    {
+      "domain": "sharafdg.com",
+      "avg_pos": 19.6,
+      "keywords": 5,
+      "rating": 402,
+      "etv": 20.12,
+      "visibility": 0.9,
+      "type": "Retail"
+    },
+    {
+      "domain": "smartlocks.ae",
+      "avg_pos": 23.0,
+      "keywords": 5,
+      "rating": 385,
+      "etv": 24.41,
+      "visibility": 0.35,
+      "type": "Direct competitor"
+    },
+    {
+      "domain": "proluxintl.com",
+      "avg_pos": 26.2,
+      "keywords": 5,
+      "rating": 369,
+      "etv": 5.02,
+      "visibility": 0.05,
+      "type": "B2B/security"
+    },
+    {
+      "domain": "mssolution.me",
+      "avg_pos": 30.8,
+      "keywords": 5,
+      "rating": 346,
+      "etv": 4.76,
+      "visibility": 0.05,
+      "type": "Solutions"
+    },
+    {
+      "domain": "dubaimachines.com",
+      "avg_pos": 13.5,
+      "keywords": 4,
+      "rating": 346,
+      "etv": 17.41,
+      "visibility": 0.95,
+      "type": "Retail/machines"
+    },
+    {
+      "domain": "philips.ae",
+      "avg_pos": 2.0,
+      "keywords": 3,
+      "rating": 294,
+      "etv": 234.63,
+      "visibility": 2.7,
+      "type": "Brand"
+    }
+  ],
+  "summaries": {
+    "ojismart.com": {
+      "kw_count_top20": 40,
+      "total_etv": 3229.15,
+      "avg_pos": 6.0,
+      "keywords_pos_1_3": 22,
+      "keywords_pos_1_10": 33,
+      "top_keywords": [
+        {
+          "keyword": "lock with door",
+          "position": 4,
+          "vol": 4400,
+          "url": "https://ojismart.com/product-category/smart-lock-category/door-handle-smart-door-lock/"
+        },
+        {
+          "keyword": "door lock",
+          "position": 5,
+          "vol": 4400,
+          "url": "https://ojismart.com/"
+        },
+        {
+          "keyword": "lock for door lock",
+          "position": 8,
+          "vol": 4400,
+          "url": "https://ojismart.com/"
+        },
+        {
+          "keyword": "smart door locks",
+          "position": 2,
+          "vol": 1300,
+          "url": "https://ojismart.com/"
+        },
+        {
+          "keyword": "smart lock for door",
+          "position": 2,
+          "vol": 1300,
+          "url": "https://ojismart.com/"
+        },
+        {
+          "keyword": "smart door lock",
+          "position": 3,
+          "vol": 1300,
+          "url": "https://ojismart.com/"
+        },
+        {
+          "keyword": "oji smart",
+          "position": 1,
+          "vol": 1000,
+          "url": "https://ojismart.com/"
+        },
+        {
+          "keyword": "smartlock",
+          "position": 1,
+          "vol": 1000,
+          "url": "https://ojismart.com/"
+        },
+        {
+          "keyword": "smart locks",
+          "position": 2,
+          "vol": 1000,
+          "url": "https://ojismart.com/"
+        },
+        {
+          "keyword": "lock for door knob",
+          "position": 3,
+          "vol": 1000,
+          "url": "https://ojismart.com/product-category/smart-lock-category/door-handle-smart-door-lock/"
+        }
+      ]
+    },
+    "smartluck.ae": {
+      "kw_count_top20": 23,
+      "total_etv": 293.08,
+      "avg_pos": 11.2,
+      "keywords_pos_1_3": 3,
+      "keywords_pos_1_10": 11,
+      "top_keywords": [
+        {
+          "keyword": "smart lock for door",
+          "position": 8,
+          "vol": 1300,
+          "url": "https://smartluck.ae/"
+        },
+        {
+          "keyword": "smart door locks",
+          "position": 12,
+          "vol": 1300,
+          "url": "https://smartluck.ae/"
+        },
+        {
+          "keyword": "smart door lock",
+          "position": 17,
+          "vol": 1300,
+          "url": "https://smartluck.ae/collections/shop-all"
+        },
+        {
+          "keyword": "smart lock",
+          "position": 4,
+          "vol": 1000,
+          "url": "https://smartluck.ae/"
+        },
+        {
+          "keyword": "smart locks",
+          "position": 15,
+          "vol": 1000,
+          "url": "https://smartluck.ae/collections/shop-all"
+        },
+        {
+          "keyword": "smartlock",
+          "position": 16,
+          "vol": 1000,
+          "url": "https://smartluck.ae/"
+        },
+        {
+          "keyword": "locks for glass doors",
+          "position": 17,
+          "vol": 480,
+          "url": "https://smartluck.ae/products/g01"
+        },
+        {
+          "keyword": "install smart lock",
+          "position": 3,
+          "vol": 320,
+          "url": "https://smartluck.ae/"
+        },
+        {
+          "keyword": "smart lock installation",
+          "position": 3,
+          "vol": 320,
+          "url": "https://smartluck.ae/"
+        },
+        {
+          "keyword": "installation smart lock",
+          "position": 4,
+          "vol": 320,
+          "url": "https://smartluck.ae/"
+        }
+      ]
+    },
+    "zeki.ae": {
+      "kw_count_top20": 15,
+      "total_etv": 61.05,
+      "avg_pos": 13.5,
+      "keywords_pos_1_3": 1,
+      "keywords_pos_1_10": 4,
+      "top_keywords": [
+        {
+          "keyword": "smart lock for door",
+          "position": 17,
+          "vol": 1300,
+          "url": "https://zeki.ae/"
+        },
+        {
+          "keyword": "smart door lock",
+          "position": 18,
+          "vol": 1300,
+          "url": "https://zeki.ae/"
+        },
+        {
+          "keyword": "smart locksmith dubai",
+          "position": 10,
+          "vol": 720,
+          "url": "https://zeki.ae/shop/installations/smart-lock-installation/"
+        },
+        {
+          "keyword": "glass door lock",
+          "position": 17,
+          "vol": 480,
+          "url": "https://zeki.ae/shop/smart-locks/fingerprint-locks/glass-door-smart-lock/"
+        },
+        {
+          "keyword": "install smart locks",
+          "position": 14,
+          "vol": 320,
+          "url": "https://zeki.ae/shop/installations/smart-lock-installation/"
+        },
+        {
+          "keyword": "electronic lock for door",
+          "position": 15,
+          "vol": 320,
+          "url": "https://zeki.ae/"
+        },
+        {
+          "keyword": "install smart lock",
+          "position": 17,
+          "vol": 320,
+          "url": "https://zeki.ae/shop/installations/smart-lock-installation/"
+        },
+        {
+          "keyword": "electronic lock door",
+          "position": 18,
+          "vol": 320,
+          "url": "https://zeki.ae/"
+        },
+        {
+          "keyword": "digital door lock",
+          "position": 20,
+          "vol": 320,
+          "url": "https://zeki.ae/"
+        },
+        {
+          "keyword": "smart locksmith",
+          "position": 3,
+          "vol": 210,
+          "url": "https://zeki.ae/shop/installations/smart-lock-installation/"
+        }
+      ]
+    },
+    "altix.ae": {
+      "kw_count_top20": 30,
+      "total_etv": 213.8,
+      "avg_pos": 13.3,
+      "keywords_pos_1_3": 2,
+      "keywords_pos_1_10": 7,
+      "top_keywords": [
+        {
+          "keyword": "smart door locks",
+          "position": 15,
+          "vol": 1300,
+          "url": "https://altix.ae/"
+        },
+        {
+          "keyword": "smart lock",
+          "position": 5,
+          "vol": 1000,
+          "url": "https://altix.ae/"
+        },
+        {
+          "keyword": "smart locks",
+          "position": 5,
+          "vol": 1000,
+          "url": "https://altix.ae/"
+        },
+        {
+          "keyword": "smartlock",
+          "position": 20,
+          "vol": 1000,
+          "url": "https://altix.ae/"
+        },
+        {
+          "keyword": "sliding lock for door",
+          "position": 9,
+          "vol": 880,
+          "url": "https://altix.ae/product-category/glassdoorlock/"
+        },
+        {
+          "keyword": "lock for sliding door",
+          "position": 11,
+          "vol": 880,
+          "url": "https://altix.ae/product-category/glassdoorlock/"
+        },
+        {
+          "keyword": "door lock for sliding door",
+          "position": 18,
+          "vol": 880,
+          "url": "https://altix.ae/product-category/glassdoorlock/"
+        },
+        {
+          "keyword": "yale locks",
+          "position": 13,
+          "vol": 590,
+          "url": "https://altix.ae/brand/yale/"
+        },
+        {
+          "keyword": "glass door lock",
+          "position": 5,
+          "vol": 480,
+          "url": "https://altix.ae/product-category/glassdoorlock/"
+        },
+        {
+          "keyword": "glass doors lock",
+          "position": 10,
+          "vol": 480,
+          "url": "https://altix.ae/product-category/glassdoorlock/"
+        }
+      ]
+    },
+    "justcare.tech": {
+      "kw_count_top20": 40,
+      "total_etv": 912.86,
+      "avg_pos": 13.9,
+      "keywords_pos_1_3": 4,
+      "keywords_pos_1_10": 8,
+      "top_keywords": [
+        {
+          "keyword": "fixing washer machine",
+          "position": 14,
+          "vol": 8100,
+          "url": "https://justcare.tech/washing-machine-repair-in-dubai-washer-machine-repair/"
+        },
+        {
+          "keyword": "washer fixing",
+          "position": 15,
+          "vol": 8100,
+          "url": "https://justcare.tech/washing-machine-repair-in-dubai-washer-machine-repair/"
+        },
+        {
+          "keyword": "lock with door",
+          "position": 16,
+          "vol": 4400,
+          "url": "https://justcare.tech/product-category/dubai/smart-door-locks/"
+        },
+        {
+          "keyword": "air con repairs near me",
+          "position": 18,
+          "vol": 4400,
+          "url": "https://justcare.tech/ac-repair-dubai/"
+        },
+        {
+          "keyword": "air conditioning repairs near me",
+          "position": 18,
+          "vol": 4400,
+          "url": "https://justcare.tech/ac-repair-dubai/"
+        },
+        {
+          "keyword": "ac repair near me",
+          "position": 19,
+          "vol": 4400,
+          "url": "https://justcare.tech/ac-repair-dubai/"
+        },
+        {
+          "keyword": "air conditioner repair dubai",
+          "position": 14,
+          "vol": 3600,
+          "url": "https://justcare.tech/ac-repair-dubai/"
+        },
+        {
+          "keyword": "refrigerator repair",
+          "position": 16,
+          "vol": 2900,
+          "url": "https://justcare.tech/refrigerator-repair-in-dubai/"
+        },
+        {
+          "keyword": "repair of aircon",
+          "position": 18,
+          "vol": 2900,
+          "url": "https://justcare.tech/ac-repair-dubai/"
+        },
+        {
+          "keyword": "ac vent cleaning",
+          "position": 18,
+          "vol": 2400,
+          "url": "https://justcare.tech/ac-duct-cleaning-in-dubai/"
+        }
+      ]
+    },
+    "smartlocks.ae": {
+      "kw_count_top20": 7,
+      "total_etv": 35.47,
+      "avg_pos": 16.1,
+      "keywords_pos_1_3": 0,
+      "keywords_pos_1_10": 1,
+      "top_keywords": [
+        {
+          "keyword": "lock with door",
+          "position": 20,
+          "vol": 4400,
+          "url": "https://smartlocks.ae/"
+        },
+        {
+          "keyword": "smart lock",
+          "position": 8,
+          "vol": 1000,
+          "url": "https://smartlocks.ae/"
+        },
+        {
+          "keyword": "sliding lock for door",
+          "position": 20,
+          "vol": 880,
+          "url": "https://smartlocks.ae/frameless-glass-door-smart-lock/"
+        },
+        {
+          "keyword": "electric door lock",
+          "position": 20,
+          "vol": 170,
+          "url": "https://smartlocks.ae/"
+        },
+        {
+          "keyword": "locks for door",
+          "position": 19,
+          "vol": 170,
+          "url": "https://smartlocks.ae/"
+        },
+        {
+          "keyword": "locks for doors",
+          "position": 12,
+          "vol": 170,
+          "url": "https://smartlocks.ae/"
+        },
+        {
+          "keyword": "smart door lock dubai",
+          "position": 14,
+          "vol": 170,
+          "url": "https://smartlocks.ae/"
+        }
+      ]
+    }
+  }
+}

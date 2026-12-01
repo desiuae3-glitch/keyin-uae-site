@@ -1,0 +1,36 @@
+keyword,monthly_volume_india,cpc_usd,competition,competition_index,keyword_difficulty,intent,cluster,seo_priority,notes
+smart door lock,12100,0.09,HIGH,100,5,transactional,core,P1,Primary head term; +49% YoY
+smart lock for door,12100,0.09,HIGH,, ,transactional,core,P1,Same cluster as smart door lock
+digital lock,8100,0.09,HIGH,96,,transactional,core,P1,India prefers digital phrasing
+digital door lock,6600,0.1,HIGH,100,,transactional,core,P1,Exact digital lock for door
+digital lock for door,6600,0.1,HIGH,,,transactional,core,P1,Synonym
+fingerprint door lock,6600,0.05,HIGH,99,,transactional,feature,P1,+50% YoY
+digital lock for main door,3600,0.14,HIGH,100,3-8,transactional,main-door,P1,Strong residential India phrasing
+digital door lock for main door,3600,0.14,HIGH,,3,transactional,main-door,P1,Synonym
+smart lock for main door,2400,0.15,HIGH,,,transactional,main-door,P1,Smart main-door variant
+biometric door lock,2400,0.09,HIGH,98,,transactional,feature,P1,Fingerprint synonym
+godrej digital lock,2400,0.06,HIGH,100,1,transactional,brand,P1,India brand leader; easiest KD
+yale smart lock,2400,0.11,HIGH,100,5,navigational,brand,P1,Global brand
+yale digital door lock,2400,0.1,HIGH,,5,transactional,brand,P1,Yale digital cluster
+yale digital lock,1900,0.11,HIGH,,3-15,transactional,brand,P1,Yale digital
+electronic door lock,1900,0.05,HIGH,100,,transactional,core,P2,Alternate phrasing
+password door lock,1600,0.03,HIGH,99,,informational,feature,P2,Keypad/PIN page
+dorset digital lock,1600,0.05,HIGH,,,transactional,brand,P2,Local brand
+qubo smart door lock,1600,0.1,HIGH,,,transactional,brand,P2,India smart-home brand
+smart door lock with camera,880,0.09,HIGH,,8,transactional,feature,P2,Camera combo
+godrej smart door lock,880,0.06,HIGH,,,transactional,brand,P2,Godrej smart line
+hafele digital door lock,880,0.1,HIGH,,,transactional,brand,P2,Premium brand
+digital door lock price,720,0.04,HIGH,95,,commercial,commercial,P2,Price intent
+yale smart door lock,720,0.12,HIGH,,1-5,navigational,brand,P2,Long-tail Yale
+wifi door lock,590,0.06,HIGH,100,3,transactional,feature,P2,Easy KD connectivity
+best digital lock for main door,590,0.25,HIGH,,22,commercial,commercial,P2,Comparison content
+glass door digital lock,480,0.12,HIGH,,,transactional,feature,P2,Glass door SKU
+keyless door lock,480,0.03,HIGH,86,8,transactional,feature,P2,Low KD entry
+smart door lock price,320,0.05,HIGH,99,,commercial,commercial,P2,Price page
+smart lock installation,210,0.24,MEDIUM,36,,commercial,service,P2,Highest CPC service
+smart door lock india,170,0.3,HIGH,100,,commercial,local,P3,Geo modifier
+digital lock india,110,0.18,HIGH,99,,commercial,local,P3,Geo modifier
+smart lock india,110,0.19,HIGH,100,,commercial,local,P3,Geo modifier
+ttlock,140,0.06,LOW,27,,navigational,brand,P3,App/ecosystem brand
+smart lock,27100,0.17,LOW,32,,transactional,caution,careful,Volatile 9.9k-74k; mixed intent — not sole primary
+fingerprint lock,27100,0.04,HIGH,76,,transactional,caution,careful,Too broad; use fingerprint door lock instead

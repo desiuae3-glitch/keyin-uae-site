@@ -1,0 +1,23 @@
+keyword,uae_volume,uae_cpc,uae_competition,india_volume,india_cpc,india_competition,intent,seo_priority,notes
+digital lock for jewelry / jewellery,,,n/a,,,n/a,n/a,skip,No measurable volume either market
+digital showcase lock,,,n/a,,,n/a,n/a,skip,No measurable volume either market
+digital display lock,,,n/a,,,n/a,n/a,skip,No measurable volume either market
+digital lock showroom,,,n/a,,,n/a,n/a,skip,No measurable volume either market
+jewellery showroom digital lock,,,n/a,,,n/a,n/a,skip,No measurable volume either market
+digital cabinet lock,30,0.51,HIGH,110,0.05,HIGH,transactional,P1,Primary product category both markets
+digital lock for cabinet,30,0.51,HIGH,110,0.05,HIGH,transactional,P1,Same cluster as digital cabinet lock
+digital drawer lock,10,1.02,HIGH,320,0.05,HIGH,transactional,P1-IN,India head term for showroom drawers
+digital locker lock,40,0.88,HIGH,260,0.08,HIGH,transactional,P1,Retail/staff lockers
+fingerprint cabinet lock,10,,MEDIUM,210,0.05,HIGH,transactional,P1-IN,India +271% YoY; UAE thin
+smart cabinet lock,30,0.58,HIGH,90,0.05,HIGH,transactional,P1,UAE +100% YoY
+smart drawer lock,10,0.48,HIGH,110,0.04,HIGH,transactional,P2,India strong
+rfid cabinet lock,10,3.57,HIGH,90,0.07,HIGH,transactional,P2,Showroom staff RFID; UAE expensive CPC
+digital cupboard lock,10,,HIGH,50,0.07,HIGH,transactional,P2-IN,India phrasing
+electronic cabinet lock,10,5.41,HIGH,40,0.03,HIGH,transactional,P2,UAE high CPC B2B; India KD~47
+electronic drawer lock,10,0.24,HIGH,50,0.02,HIGH,transactional,P2,Support term
+biometric cabinet lock,10,1.89,HIGH,40,0.04,HIGH,transactional,P2,Fingerprint synonym cluster
+keyless cabinet lock,10,0.08,HIGH,20,0.01,HIGH,transactional,P3,Low volume both
+password cabinet lock,10,,n/a,10,0.01,MEDIUM,transactional,P3,Micro
+digital lock,210,0.5,HIGH,8100,0.09,HIGH,transactional,hub-careful,Mostly door locks — filter on-page
+digital door lock,320,0.86,HIGH,6600,0.1,HIGH,transactional,hub-careful,Entrance door intent dominant
+electronic lock,50,1.09,HIGH,1000,0.05,HIGH,transactional,hub-careful,Broad; mixed intent

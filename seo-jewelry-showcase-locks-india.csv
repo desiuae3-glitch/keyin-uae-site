@@ -1,0 +1,34 @@
+keyword,monthly_volume_india,cpc_usd,competition,competition_index,intent,cluster,seo_priority,uae_volume,notes
+showcase lock,320,0.01,HIGH,96,informational/transactional,exact,P2,10,Real India demand — primary use-case keyword
+display case lock,20,0.06,HIGH,91,transactional,exact,P3,10,Low long-tail
+display case with lock,20,0.06,HIGH,91,transactional,exact,P3,10,Synonym
+jewelry case lock,10,,HIGH,100,transactional,exact,P3,10,Micro volume
+jewellery case lock,10,,HIGH,100,transactional,exact,P3,10,UK spelling preferred in India
+jewelry showcase lock,,,n/a,,n/a,exact,skip,,No measurable India Ads volume
+jewellery showcase lock,,,n/a,,n/a,exact,skip,,No measurable India Ads volume
+jewelry showroom lock,,,n/a,,n/a,exact,skip,,No measurable India Ads volume
+jewellery showroom lock,,,n/a,,n/a,exact,skip,,No measurable India Ads volume
+jewelry cabinet lock,10,0.4,HIGH,86,transactional,exact,P3,10,Bridge phrase
+jewellery cabinet lock,10,0.4,HIGH,86,transactional,exact,P3,10,UK spelling
+glass cabinet lock,140,0.05,HIGH,96,transactional,display-adjacent,P2,30,Best display-adjacent; KD~48
+digital cabinet lock,110,0.05,HIGH,87,transactional,electronic,P2,30,Electronic product angle
+electronic cabinet lock,40,0.03,HIGH,80,transactional,electronic,P2,10,KD~47
+fingerprint cabinet lock,210,0.05,HIGH,,transactional,electronic,P2,,From suggestions
+drawer lock,9900,0.03,HIGH,92,transactional,commercial-core,P1,720,Largest India head term
+cupboard lock,6600,0.03,HIGH,94,transactional,commercial-core,P1,590,Dominant India phrasing
+glass door lock,5400,0.03,HIGH,92,transactional,commercial-core,P1,480,Showroom glass / sliding cases
+wardrobe lock,3600,0.03,HIGH,96,transactional,commercial-core,P1,140,Very strong in India
+cam lock,1900,0.09,HIGH,71,transactional,commercial-core,P1,320,Hardware type for showcases
+cabinet lock,1300,0.02,HIGH,95,transactional,commercial-core,P1,720,Growing; Jun spike to 2400
+push lock,1300,0.02,MEDIUM,65,transactional,commercial-core,P1,90,Easier paid competition
+locker lock,1000,0.02,HIGH,90,transactional,related,P2,170,Retail storage related
+sliding door lock glass,880,0.02,HIGH,91,transactional,related,P2,110,Glass showcase sliding doors
+cabinet door lock,390,0.03,HIGH,94,transactional,related,P2,110,Long-tail support
+cabinet with lock,260,0.08,HIGH,,transactional,related,P2,90,Broader product search
+storage cabinet lock,210,0.07,HIGH,,transactional,related,P3,50,Higher CPC niche
+cabinet drawer lock,210,0.03,HIGH,,transactional,related,P3,40,Drawer + cabinet overlap
+jewellery lock,170,0.01,HIGH,78,transactional,exact,P3,10,Ambiguous; KD~19
+jewelry display case with lock,10,0.01,LOW,24,transactional,exact,P3,10,Long-tail low competition
+jewellery box with lock,1900,0.02,HIGH,99,transactional,AVOID,skip,170,Consumer jewellery BOXES — wrong intent
+jewellery lock box,1900,0.02,HIGH,99,transactional,AVOID,skip,170,Consumer jewellery BOXES — wrong intent
+zip lock bag for jewellery,590,0.02,HIGH,100,transactional,AVOID,skip,,Packaging — unrelated

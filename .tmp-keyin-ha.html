@@ -1,0 +1,1221 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, minimum-scale=1.0, viewport-fit=cover, user-scalable=no"
+    />
+    <meta http-equiv="X-UA-compatible" content="IE=edge" />
+    <meta name="author" content="" />
+    <meta name="description" content="" />
+    <meta name="keywords" content="" />
+    <meta property="og:url" content="/" />
+    <meta property="og:title" content="" />
+    <!-- <meta property="og:image" content="../assets/en/img/favicon/.png" /> -->
+    <meta property="og:description" content="" />
+    <meta name="apple-mobile-web-app-title" content="" />
+    <meta name="theme-color" content="#ffffff" />
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="../assets/en/css/lib/jquery-ui.css?t=1775817054689"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="../assets/en/css/lib/swiper.min.css?t=1775817054689"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="../assets/en/css/common.min.css?t=1775817054689"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="../assets/en/css/style.min.css?t=1775817054689"
+    />
+    <link
+      rel="stylesheet"
+      type="text/css"
+      href="../assets/en/css/vb/defult.css?t=1775817054689"
+    />
+
+    <script src="../assets/en/js/lib/jquery-3.6.0.min.js?t=1775817054689"></script>
+    <script src="../assets/en/js/lib/jquery-ui.min.js?t=1775817054689"></script>
+    <script src="../assets/en/js/theme-vendors.min.js?t=1775817054689"></script>
+    <script src="../assets/en/js/lib/swiper.min.js?t=1775817054689"></script>
+    <script src="../assets/en/js/bootsnav.js?t=1775817054689"></script>
+    <script src="../assets/en/js/hamburger-menu.js?t=1775817054689"></script>
+    <script src="../assets/en/js/jquery.nav.js?t=1775817054689"></script>
+    <script src="../assets/en/js/main.js?t=1775817054689"></script>
+    <script src="../assets/en/js/common.js?t=1775817054689"></script>
+    <script src="../assets/en/js/custom.js?t=1775817054689"></script>
+    <title></title>
+
+    <link rel="stylesheet" href="../assets/en/css/vb/detail.css?t=1775817054689" />
+    <link
+      rel="stylesheet"
+      href="../assets/en/css/vb/additional.css?t=1775817054689"
+    />
+  </head>
+
+  <body>
+    <div id="wrap">
+      <header class="header-with-topbar fixed-topbar" id="menulink">
+        <!-- 상단바 (전화번호,이메일,회원관련메뉴,언어선택) -->
+        <style>
+          @media (max-width: 767px) {
+            .header-social-icon .dropdown-style-1 .btn {
+              font-size: 12px;
+            }
+
+            .header-social-icon .dropdown-style-1 .dropdown-menu li a {
+              font-size: 12px;
+            }
+
+            .col-sm-5 {
+              flex: 0 0 auto;
+              width: inherit;
+              flex-grow: 1;
+            }
+          }
+        </style>
+
+        <div class="top-header-area bg-black padding-9px-tb sm-padding-8px-tb">
+          <div class="container-lg sm-no-padding">
+            <div class="row align-items-center m-0">
+              <div
+                class="col-md-4 col-sm-5 ps-lg-0 d-flex align-items-center justify-content-start vertical-align-middle pc"
+                style="opacity: 0"
+              >
+                <!-- <a
+                        href="mailto:sales@raonark.com"
+                        class="font-size-12 font-weight-500 text-link-white-2 line-height-normal"
+                        title="sales@raonark.com"
+                        ><i class="fa fa-envelope margin-5px-right font-size-14"></i> sales@raonark.com</a
+                    > -->
+              </div>
+              <div
+                class="col-md-8 col-sm-5 pe-lg-0 d-flex align-items-center justify-content-end"
+              >
+                <div
+                  class="header-social-icon sm-text-right d-md-inline"
+                  style="display: none !important"
+                >
+                  <div
+                    class="xans-element- xans-layout xans-layout-statelogoff no-padding no-margin alt-font d-md-inline"
+                  >
+                    <a
+                      class="padding-15px-right font-size-12"
+                      href="./member/login.html"
+                      >LOGIN</a
+                    >
+                    <a
+                      class="padding-15px-right font-size-12"
+                      href="./member/join.html"
+                      >JOIN</a
+                    >
+                    <a
+                      href="./order/basket.html"
+                      class="xans-element- xans-layout xans-layout-orderbasketcount btnBasket font-size-12"
+                      >CART
+                      <span class="cart_no alt-font text-black font-weight-700"
+                        >0</span
+                      >
+                    </a>
+                  </div>
+                </div>
+                <div
+                  class="separator-line-verticle-extra-small bg-dark-gray d-inline-block margin-two-half-lr position-relative align-middle top-1px"
+                  style="display: none !important"
+                ></div>
+                <div class="header-social-icon sm-text-right d-md-inline">
+                  <div class="btn-group dropdown-style-1 margin-10px-left">
+                    <button
+                      type="button"
+                      class="btn dropdown-toggle sm-w-100"
+                      data-bs-toggle="dropdown"
+                      aria-haspopup="true"
+                      aria-expanded="false"
+                    >
+                      English <span class="caret"></span>
+                    </button>
+                    <ul
+                      class="dropdown-menu"
+                      style="box-shadow: 0 0 5px rgba(0, 0, 0, 0.3)"
+                    >
+                      <li><a href="../index.html" title="korea">Korea</a></li>
+                      <li><a href="../en/index.html" title="English">English</a></li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- end topbar -->
+        <nav
+          class="navbar navbar-default bootsnav navbar-fixed-top header-light-transparent background-transparent navbar-expand-lg on no-full"
+        >
+          <div class="container-lg nav-header-container">
+            <!-- 로고 -->
+            <style>
+              @media screen and (max-width: 767px) {
+                img.logo-dark.default {
+                  height: 25px;
+                }
+              }
+            </style>
+            <div class="col-auto col-lg-3 ps-0">
+              <a href="../en/index.html" title="vbweb" class="logo"
+                ><img
+                  src="../assets/en/img/main_logo-1.png"
+                  data-at2x="../assets/en/img/main_logo-1.png"
+                  class="logo-dark default"
+                  alt="Pofo"
+                  width="186"
+                  height="37" /><img
+                  src="../assets/en/img/logo-whitex.png"
+                  data-at2x="../assets/en/img/logo-whitex.png"
+                  alt="Pofo"
+                  class="logo-light"
+                  width="0"
+                  height="0"
+              /></a>
+            </div>
+
+            <!-- 상단 메뉴 -->
+            <style>
+              @media (max-width: 992px) {
+                header nav .navbar-nav.text-normal > li > a {
+                  font-weight: 600;
+                  font-size: 24px;
+                }
+
+                .simple-dropdown .dropdown-menu > li > a {
+                  font-size: 22px;
+                  color: #9d9d9d;
+                }
+
+                .navbar-nav li > a,
+                nav.navbar.navbar-default ul.nav > li > a,
+                nav.navbar-brand-top.navbar.navbar-default ul.nav > li > a,
+                header .navbar-nav li > a,
+                header
+                  nav.navbar-fixed-top.header-light-transparent.white-link
+                  .navbar-nav
+                  > li
+                  > a,
+                header
+                  nav.navbar-fixed-top.header-light.white-link
+                  .navbar-nav
+                  > li
+                  > a,
+                nav.navbar.bootsnav li.dropdown ul.mega-menu-full li > a,
+                header.sticky
+                  nav.navbar.navbar-default.navbar-fixed-top
+                  ul.nav
+                  > li
+                  > a
+                  header.sticky
+                  nav.navbar.navbar-default.navbar-top
+                  ul.nav
+                  > li
+                  > a,
+                nav.navbar.bootsnav
+                  li.dropdown
+                  ul.mega-menu-full
+                  li.dropdown-header {
+                  margin: 0;
+                  padding: 20px 15px;
+                  font-size: 20px;
+                  color: #fff;
+                  display: block;
+                  line-height: normal;
+                }
+
+                nav.navbar.bootsnav
+                  ul.nav
+                  li.dropdown.simple-dropdown
+                  ul.dropdown-menu
+                  > li
+                  > a {
+                  padding: 15px;
+                  font-size: 20px;
+                  border-top: solid 1px #555555;
+                }
+
+                .navbar-nav > li.dropdown > .fas {
+                  display: block;
+                  position: absolute;
+                  text-align: right;
+                  left: 0px;
+                  right: 0px;
+                  top: 0;
+                  color: #fff;
+                  font-size: 28px;
+                  cursor: pointer;
+                  padding: 20px 25px;
+                }
+
+                nav.navbar.bootsnav.no-full .navbar-collapse {
+                }
+
+                .navbar-toggler .icon-bar {
+                  display: block;
+                  width: 30px;
+                  height: 4px;
+                  border-radius: 1px;
+                }
+
+                nav .accordion-menu,
+                .sticky nav .accordion-menu {
+                  margin-right: 5px;
+                  padding: 24px;
+                }
+
+                nav.navbar.bootsnav
+                  ul.nav
+                  li.dropdown.simple-dropdown
+                  > .dropdown-menu {
+                  background-color: rgb(23 23 23 / 0%);
+                }
+              }
+            </style>
+
+            <div class="col accordion-menu pe-0 pe-md-3">
+              <button
+                type="button"
+                class="navbar-toggler collapsed"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbar-collapse-toggle-1"
+              >
+                <span class="sr-only">toggle navigation</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+              </button>
+              <div
+                class="navbar-collapse collapse justify-content-end"
+                id="navbar-collapse-toggle-1"
+              >
+                <ul
+                  id="accordion"
+                  class="nav navbar-nav navbar-left no-margin alt-font text-normal"
+                  data-in="animate__fadeIn"
+                  data-out="animate__fadeOut"
+                >
+                  <!-- start menu item -->
+                <li class="dropdown simple-dropdown">
+                  <a href="./brand.html" data-bs-toggle="dropdown"
+                    >About Us</a
+                  >
+                </li>
+
+                  <li class="dropdown simple-dropdown">
+                    <a href="./product.html" data-bs-toggle="dropdown"
+                      >Products</a
+                    ><i
+                      class="fas fa-angle-down dropdown-toggle"
+                      data-bs-toggle="dropdown"
+                      aria-hidden="true"
+                    ></i>
+                    <!-- start sub menu -->
+                    <ul
+                      class="dropdown-menu animated animate__fadeOut"
+                      role="menu"
+                      style="top: 68px; display: none; opacity: 1"
+                    >
+                      <li><a href="./keyin-list.html">Keyin</a></li>
+                      <li><a href="./ark-list.html">Ark</a></li>
+                    </ul>
+                  </li>
+
+
+                  <li class="dropdown simple-dropdown">
+                    <a href="./design.html" data-bs-toggle="dropdown"
+                      >Technology</a
+                    ><i
+                      class="fas fa-angle-down dropdown-toggle"
+                      data-bs-toggle="dropdown"
+                      aria-hidden="true"
+                    ></i>
+                    <!-- start sub menu -->
+                    <ul
+                      class="dropdown-menu animated animate__fadeOut"
+                      role="menu"
+                      style="top: 68px; display: none; opacity: 1"
+                    >
+                      <li><a href="./design.html">Design</a></li>
+                      <li><a href="./mortise.html">Mortise</a></li>
+                      <li>
+                        <a href="./iot-service.html"
+                          >Iot &amp; Plus link</a
+                        >
+                      </li>
+                      <!--li><a href="./technology/reliability_test.html">Reliability test</a></li-->
+                    </ul>
+                  </li>
+
+                  <li class="dropdown simple-dropdown">
+                    <a href="./portfolio.html" data-bs-toggle="dropdown"
+                      >Business</a
+                    ><i
+                      class="fas fa-angle-down dropdown-toggle"
+                      data-bs-toggle="dropdown"
+                      aria-hidden="true"
+                    ></i>
+                    <!-- start sub menu -->
+                    <ul
+                      class="dropdown-menu animated animate__fadeOut"
+                      role="menu"
+                      style="top: 68px; display: none; opacity: 1"
+                    >
+                      <li><a href="./portfolio.html">portfolio</a></li>
+                    </ul>
+                  </li>
+
+                  <li class="dropdown simple-dropdown">
+                    <a href="./faq.html" data-bs-toggle="dropdown">Customer Center</a
+                    ><i
+                      class="fas fa-angle-down dropdown-toggle"
+                      data-bs-toggle="dropdown"
+                      aria-hidden="true"
+                    ></i>
+                    <ul
+                      class="dropdown-menu animated"
+                      role="menu"
+                      style="top: 68px"
+                    >
+                      <li><a href="./faq.html">FAQ</a></li>
+                      <li><a href="./manual.html">Product manual</a></li>
+                    </ul>
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- 검색하기 -->
+            <!--import(/_vb/page/layout/search.html)-->
+          </div>
+        </nav>
+      </header>
+
+      <div id="container">
+        <div id="contents">
+          <!-- 컨텐츠 시작 -->
+          <style>
+            .sec_content.top-space {
+              margin-top: 104px;
+              padding: 130px 0;
+              overflow: hidden;
+            }
+
+            .sec_content {
+              padding-top: 50px !important;
+            }
+
+            .ec-base-button .vb-btn-1,
+            .ec-base-button .vb-btn-1-white {
+              height: 47px !important;
+              line-height: 47px !important;
+              padding: 0 !important;
+            }
+
+            .ec-base-button .vb-btn-1 span,
+            .ec-base-button .vb-btn-1-white.wish {
+              font-size: 16px;
+            }
+
+            @media screen and (max-width: 767px) {
+              .sec_content {
+                padding-top: 0px !important;
+              }
+
+              .ec-base-button .vb-btn-1,
+              .ec-base-button .vb-btn-1-white {
+                height: 45px !important;
+                line-height: 45px !important;
+                padding: 0 !important;
+              }
+
+              .ec-base-button .vb-btn-1 span,
+              .ec-base-button .vb-btn-1-white.wish {
+                font-size: 16px;
+                letter-spacing: 1px;
+              }
+            }
+
+            /*구매기능 임시 삭제*/
+            #totalProducts,
+            .xans-product-detail .infoArea .xans-product-action {
+              display: none !important;
+            }
+
+            .totalPrice {
+              border-top: 1px solid #eee;
+              padding: 20px 0;
+            }
+          </style>
+          <section class="sec_content top-space">
+            <div class="container">
+              <div id="detail_inner">
+                <div
+                  class="xans-element- xans-product xans-product-detail top_inner"
+                >
+                  <div class="detailArea">
+                    <!-- Image 영역 -->
+                    <div
+                      class="xans-element- xans-product xans-product-image imgArea"
+                    >
+                      <!-- Swiper -->
+                      <div class="keyImg">
+                        <div
+                          style="
+                            --swiper-navigation-color: #fff;
+                            --swiper-pagination-color: #fff;
+                          "
+                          class="swiper detailImgSwiper"
+                        >
+                          <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                              <div class="thumbnail">
+                                <img
+                                  src="../assets/en/img/product_detail/keyin-detail-ha-img-01.jpg"
+                                  alt="Keyin S"
+                                  class="BigImage"
+                                  data-no-retina=""
+                                />
+                              </div>
+                            </div>
+                            <div class="swiper-slide">
+                              <div class="thumbnail">
+                                <img
+                                  src="../assets/en/img/product_detail/keyin-detail-ha-img-02.jpg"
+                                  alt="Keyin S"
+                                  class="BigImage"
+                                  data-no-retina=""
+                                />
+                              </div>
+                            </div>
+                            <div class="swiper-slide">
+                              <div class="thumbnail">
+                                <img
+                                  src="../assets/en/img/product_detail/keyin-detail-ha-img-03.jpg"
+                                  alt="Keyin S"
+                                  class="BigImage"
+                                  data-no-retina=""
+                                />
+                              </div>
+                            </div>
+                            <div class="swiper-slide">
+                              <div class="thumbnail">
+                                <img
+                                  src="../assets/en/img/product_detail/keyin-detail-ha-img-04.jpg"
+                                  alt="Keyin S"
+                                  class="BigImage"
+                                  data-no-retina=""
+                                />
+                              </div>
+                            </div>
+                            <div class="swiper-slide">
+                              <div class="thumbnail">
+                                <img
+                                  src="../assets/en/img/product_detail/keyin-detail-ha-img-05.jpg"
+                                  alt="Keyin S"
+                                  class="BigImage"
+                                  data-no-retina=""
+                                />
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <div class="listImg">
+                        <div thumbsSlider="" class="swiper detailthumbsSwiper">
+                          <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                              <img
+                                src="../assets/en/img/product_detail/keyin-detail-ha-img-01.jpg"
+                              />
+                            </div>
+                            <div class="swiper-slide">
+                              <img
+                                src="../assets/en/img/product_detail/keyin-detail-ha-img-02.jpg"
+                              />
+                            </div>
+                            <div class="swiper-slide">
+                              <img
+                                src="../assets/en/img/product_detail/keyin-detail-ha-img-03.jpg"
+                              />
+                            </div>
+                            <div class="swiper-slide">
+                              <img
+                                src="../assets/en/img/product_detail/keyin-detail-ha-img-04.jpg"
+                              />
+                            </div>
+                            <div class="swiper-slide">
+                              <img
+                                src="../assets/en/img/product_detail/keyin-detail-ha-img-05.jpg"
+                              />
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                      <!-- //참고 -->
+                    </div>
+                    <script src="../assets/en/js/detail.js?t=1775817054689"></script>
+                    <!-- //Image 영역 -->
+
+                    <!-- 상세정보 내역 -->
+                    <div class="infoArea soldout_displaynone">
+                      <div class="product_title">Keyin HA</div>
+                      <div class="likeButton displaynone">
+                        <!--<img src="/skin-skin5/_vb/img/like_btn_bg_left2.png" /><button type="button">LIKE<span class="count"></span></button><img src="/skin-skin5/_vb/img/like_btn_bg_right2.png" />-->
+                      </div>
+
+                      <!--<div class="custom_pro displaynone" d-price="" d-custom=""></div>-->
+
+                      <div
+                        class="xans-element- xans-product xans-product-detaildesign"
+                      >
+                        <!--
+                                출력 갯수 지정 변수, 없으면 설정된 전체가 나옵니다.
+                                count = 10
+                            -->
+                        <div border="0" summary="">
+                          <ul>
+                            <li
+                              style="display: none"
+                              class="product_name_css xans-record-"
+                            >
+                              <span class="title"
+                                ><span
+                                  class=""
+                                  style="font-size: 20px; color: #555555"
+                                  >상품명</span
+                                ></span
+                              >
+                              <span class="con"
+                                ><span
+                                  class=""
+                                  style="font-size: 20px; color: #555555"
+                                  >Keyin HA</span
+                                ></span
+                              >
+                            </li>
+                            <li class="summary_desc_css xans-record-">
+                              <span class="title" style="display: none"
+                                ><span
+                                  class=""
+                                  style="font-size: 16px; color: #555555"
+                                ></span
+                              ></span>
+                              <span class="con"
+                                ><span
+                                  class=""
+                                  style="font-size: 16px; color: #555555"
+                                  >Try Keyin's hybrid non-drilled door lock, which can be installed with just one basic hole without the need for drilling a separate hole, while maintaining premium value in function and size.</span
+                                ></span
+                              >
+                            </li>
+                            <li class="simple_desc_css xans-record-">
+                              <span class="title"
+                                ><span
+                                  class=""
+                                  style="font-size: 16px; color: #555555"
+                                ></span
+                              ></span>
+                              <span class="con"
+                                ><span
+                                  class=""
+                                  style="font-size: 16px; color: #555555"
+                                >
+                                  <div class="margin-20px-top">
+                                    <a
+                                      href="../assets/en/img/manual/KeyinHA[HA100J]_Manual.pdf"
+                                      target="_blank"
+                                      class="btn btn-transparent-black btn-large sm-margin-10px-top"
+                                      >Instruction manual</a
+                                    >
+                                  </div>
+                                </span></span
+                              >
+                            </li>
+                            <li class="custom_option1_css xans-record-">
+                              <span class="title"
+                                ><span
+                                  class=""
+                                  style="font-size: 14px; color: #333333"
+                                  >Entry Method</span
+                                ></span
+                              >
+                              <span class="con"
+                                ><span
+                                  class=""
+                                  style="font-size: 14px; color: #333333"
+                                  >password card fingerprint</span
+                                ><img
+                                  src="../assets/en/img/product_detail/keyin_number.png"
+                                  alt="password"
+                                  data-no-retina="" /><img
+                                  src="../assets/en/img/product_detail/keyin_card.png"
+                                  alt="card"
+                                  data-no-retina="" /><img
+                                  src="../assets/en/img/product_detail/keyin_fingerprint.png"
+                                  alt="card"
+                                  data-no-retina=""
+                              /></span>
+                            </li>
+                            <li class="custom_option4_css xans-record-">
+                              <span class="title"
+                                ><span
+                                  class=""
+                                  style="font-size: 14px; color: #333333"
+                                  >Front Body</span
+                                ></span
+                              >
+                              <span class="con"
+                                ><span
+                                  class=""
+                                  style="font-size: 14px; color: #333333"
+                                  >83(W) X 333(H) X 30(D) mm : Excluding handle</span
+                                ></span
+                              >
+                            </li>
+                            <li class="custom_option5_css xans-record-">
+                              <span class="title"
+                                ><span
+                                  class=""
+                                  style="font-size: 14px; color: #333333"
+                                  >Main Body</span
+                                ></span
+                              >
+                              <span class="con"
+                                ><span
+                                  class=""
+                                  style="font-size: 14px; color: #333333"
+                                  >83(W) X 323(H) X 36(D) mm : Excluding handle</span
+                                ></span
+                              >
+                            </li>
+                          </ul>
+                        </div>
+                      </div>
+
+                      <!-- 국문 사용시 영역 -->
+                      <div id="totalPrice" class="totalPrice">
+                        <strong>TOTAL</strong> :
+                        <span class="total"
+                          ><strong><em class="">330,000원</em></strong>
+                          (1개)</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                  <!-- 국문 사용시 영역 -->
+                </div>
+                <!-- 하단 상품 정보 S -->
+                <div class="xans-element- xans-product xans-product-additional">
+                  <!-- 관련상품 -->
+                  <!--// 관련상품 -->
+                  <!-- 상품상세정보 -->
+                  <div style="overflow: hidden">
+                    <div id="prdDetail" class="ec-base-tab_detail grid5">
+                      <div class="tab_margin"></div>
+                      <div class="detail_tap_inner">
+                        <ul class="menu">
+                          <li class="selected">
+                            <a href="#prdDetail">Product information</a>
+                          </li>
+                        </ul>
+                      </div>
+
+                      <div
+                        class="xans-element- xans-product xans-product-detail"
+                      >
+                        <div class="eventArea displaynone">
+                          <div class="event"></div>
+                        </div>
+                      </div>
+
+                      <!-- 상품 정보 시작 -->
+                      <div
+                        class="xans-element- xans-product xans-product-additional"
+                      >
+                        <div class="cont">
+                          <div
+                            class="edibot-product-detail"
+                            style="
+                              width: 1000px;
+                              max-width: 100%;
+                              margin: 0 auto;
+                            "
+                          >
+                            <div
+                              data-api="1.0.0"
+                              data-classid="undefined"
+                              data-created="2025-01-02 13:37:53"
+                              data-groupid="null"
+                              data-projectid="N250102_1337"
+                              data-sessionid="1"
+                              data-shoplang="ko_KR"
+                              data-shopno="1"
+                              data-version="2.0.0"
+                              type="application/json"
+                              class="-edibot-metadata"
+                            >
+                              <!--{"api":"1.0.0","groupid":null,"mallid":"keyin","projectid":"N250102_1337","sessionid":1,"version":"2.0.0","shopno":1,"shoplang":"ko_KR","created":"2025-01-02 13:37:53"}-->
+                            </div>
+                            <style>
+                              .edibot-product-detail
+                                .edb-img-tag-w:has(img[ec-data-src]:first-child)
+                                > div:has(div[data-aos] img[ec-data-src]) {
+                                visibility: hidden;
+                              }
+
+                              .edibot-product-detail
+                                .edb-img-tag-w
+                                > div:has(div[data-aos] img[ec-data-src]) {
+                                position: absolute;
+                                top: 0% !important;
+                                left: 50% !important;
+                                transform: translate(0%, 0%) rotate(0deg) !important;
+                              }
+
+                              .edibot-product-detail
+                                .edb-img-tag-w
+                                > div
+                                div[data-aos]
+                                div:has(img[ec-data-src]) {
+                                position: absolute !important;
+                                top: 0 !important;
+                                left: 0 !important;
+                                transform: none !important;
+                              }
+
+                              .edibot-product-detail * {
+                                font-family: inherit;
+                                font-size: inherit;
+                              }
+
+                              .edibot-product-detail img[src=""],
+                              .edibot-product-detail img:not([src]) {
+                                visibility: hidden !important;
+                                height: 1px !important;
+                              }
+
+                              .edibot-product-detail div#edb-img-tag,
+                              .edibot-product-detail div#edb-img-tag * {
+                                position: unset;
+                                border: 0;
+                                border-radius: 0;
+                                box-sizing: content-box;
+                                height: auto;
+                                line-height: normal;
+                                min-height: auto;
+                                text-align: left;
+                                transform: none;
+                                margin: 0;
+                                opacity: 1;
+                                padding: 0;
+                                transition: opacity 0.15s linear,
+                                  background 0.15s linear, border 0.15s linear;
+                              }
+
+                              .edibot-product-detail div#edb-img-tag .edb-tag {
+                                position: absolute;
+                                display: block;
+                                background: rgba(0, 0, 0, 0.3);
+                                border-radius: 50%;
+                                border: 1px solid transparent;
+                                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+                                box-sizing: border-box;
+                                cursor: pointer;
+                                height: 32px;
+                                text-decoration: none;
+                                transform: translate(-50%, -50%);
+                                width: 32px;
+                              }
+
+                              .edibot-product-detail
+                                .edb-img-tag-w.hover
+                                div#edb-img-tag
+                                .edb-tag {
+                                opacity: 0;
+                                visibility: hidden;
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag:before {
+                                content: "";
+                                position: absolute;
+                                top: -1px;
+                                left: -1px;
+                                right: -1px;
+                                bottom: -1px;
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag:after {
+                                content: "";
+                                position: absolute;
+                                top: 0;
+                                left: 0;
+                                right: 0;
+                                bottom: 0;
+                                display: block;
+                                background-color: #fff;
+                                border-radius: 50%;
+                                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+                                height: 10px;
+                                margin: auto;
+                                transition: transform 0.15s linear;
+                                width: 10px;
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag
+                                .edb-tag-name {
+                                position: absolute;
+                                display: block;
+                                align-items: center;
+                                background: #fff;
+                                box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+                                color: #000;
+                                font-family: -apple-system, Apple SD Gothic Neo,
+                                  malgun gothic, arial, sans-serif;
+                                font-size: 12px;
+                                font-style: normal;
+                                line-height: 36px;
+                                margin: 50% 0 0 50%;
+                                max-width: 201px;
+                                opacity: 0;
+                                overflow: hidden;
+                                padding: 0 28px 0 11px;
+                                text-decoration: none;
+                                text-overflow: ellipsis;
+                                transform: translate(-50%, -100%)
+                                  translateY(-26px);
+                                visibility: hidden;
+                                white-space: nowrap;
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag
+                                .edb-tag-name:after {
+                                content: "";
+                                position: absolute;
+                                top: 0;
+                                bottom: 1px;
+                                right: 10px;
+                                margin: auto 0;
+                                background: url(/assets/en/img/bg/bg_tag.png)
+                                  no-repeat;
+                                background-size: 5px 9px;
+                                height: 9px;
+                                margin-left: 10px;
+                                width: 5px;
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag.top:before {
+                                margin-top: -10px;
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag.right:before {
+                                margin-right: -10px;
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag.right
+                                .edb-tag-name {
+                                transform: translate(26px, -50%);
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag.bottom:before {
+                                margin-bottom: -10px;
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag.bottom
+                                .edb-tag-name {
+                                transform: translate(-50%, 26px);
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag.left:before {
+                                margin-left: -10px;
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag.left
+                                .edb-tag-name {
+                                transform: translate(-100%, -50%)
+                                  translateX(-26px);
+                              }
+
+                              .edibot-product-detail
+                                .edb-img-tag-w.hover:hover
+                                div#edb-img-tag
+                                .edb-tag,
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag:hover
+                                .edb-tag-name {
+                                opacity: 1;
+                                visibility: visible;
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag:hover {
+                                border: 1px solid #eee;
+                                background-color: #009cff;
+                                box-shadow: none;
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag:hover:after {
+                                transform: scale(0.6);
+                              }
+
+                              .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag
+                                .edb-tag-name:hover {
+                                text-decoration: underline;
+                              }
+
+                              html:lang(ja)
+                                .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag
+                                .edb-tag-name {
+                                font-family: -apple-system, verdana, Meiryo,
+                                  "メイリオ", sans-serif;
+                              }
+
+                              html:lang(en)
+                                .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag
+                                .edb-tag-name,
+                              html:lang(vi)
+                                .edibot-product-detail
+                                div#edb-img-tag
+                                .edb-tag
+                                .edb-tag-name {
+                                font-family: -apple-system, Helvetica Neue,
+                                  Helvetica, Arial, Sans-serif;
+                              }
+
+                              @media only screen and (hover: none) and (pointer: coarse) {
+                                .edibot-product-detail
+                                  .edb-img-tag-w.hover
+                                  div#edb-img-tag
+                                  .edb-tag {
+                                  opacity: 1;
+                                  visibility: visible;
+                                }
+                              }
+                            </style>
+                            <div style="position: relative" class="edb-img-tag-w html" ><div style=" width: 100%;height: 100%;position: relative;"><img data-fr-image-pasted="true" src="../assets/en/img/product_detail/keyin_ha/keyin_ha_1.jpg"   result="success" name="keyin_ha_1.jpg"  size="950px/120px" filesize="2,29 kB" error="" style=" max-width: 100%; color: rgb(0, 0, 0);font-family: '맑은 고딕', 'Malgun Gothic', 돋움, Dotum;font-size: 12px;font-style: normal;font-variant-ligatures: normal;ont-variant-caps: normal; font-weight: 400;letter-spacing: normal;orphans: 2;text-indent: 0px;text-transform: none;widows: 2;word-spacing: 0px; -webkit-text-stroke-width: 0px;white-space: normal;text-decoration-thickness: initial;text-decoration-style: initial;text-decoration-color: initial;display: block; vertical-align: top;margin: 0px auto;text-align: center;" width="100%" height="100%" data-no-retina="" /></div></div>
+                            <div style="position: relative" class="edb-img-tag-w html" ><div style=" width: 100%;height: 100%;position: relative;"><img data-fr-image-pasted="true" src="../assets/en/img/product_detail/keyin_ha/keyin_ha_2.jpg"   result="success" name="keyin_ha_2.jpg"  size="950px/120px" filesize="2,29 kB" error="" style=" max-width: 100%; color: rgb(0, 0, 0);font-family: '맑은 고딕', 'Malgun Gothic', 돋움, Dotum;font-size: 12px;font-style: normal;font-variant-ligatures: normal;ont-variant-caps: normal; font-weight: 400;letter-spacing: normal;orphans: 2;text-indent: 0px;text-transform: none;widows: 2;word-spacing: 0px; -webkit-text-stroke-width: 0px;white-space: normal;text-decoration-thickness: initial;text-decoration-style: initial;text-decoration-color: initial;display: block; vertical-align: top;margin: 0px auto;text-align: center;" width="100%" height="100%" data-no-retina="" /></div></div>
+                            <div style="position: relative" class="edb-img-tag-w html" ><div style=" width: 100%;height: 100%;position: relative;"><img data-fr-image-pasted="true" src="../assets/en/img/product_detail/keyin_ha/keyin_ha_3.jpg"   result="success" name="keyin_ha_3.jpg"  size="950px/120px" filesize="2,29 kB" error="" style=" max-width: 100%; color: rgb(0, 0, 0);font-family: '맑은 고딕', 'Malgun Gothic', 돋움, Dotum;font-size: 12px;font-style: normal;font-variant-ligatures: normal;ont-variant-caps: normal; font-weight: 400;letter-spacing: normal;orphans: 2;text-indent: 0px;text-transform: none;widows: 2;word-spacing: 0px; -webkit-text-stroke-width: 0px;white-space: normal;text-decoration-thickness: initial;text-decoration-style: initial;text-decoration-color: initial;display: block; vertical-align: top;margin: 0px auto;text-align: center;" width="100%" height="100%" data-no-retina="" /></div></div>
+                            <div style="position: relative" class="edb-img-tag-w html" ><div style=" width: 100%;height: 100%;position: relative;"><img data-fr-image-pasted="true" src="../assets/en/img/product_detail/keyin_ha/keyin_ha_4.jpg"   result="success" name="keyin_ha_4.jpg"  size="950px/120px" filesize="2,29 kB" error="" style=" max-width: 100%; color: rgb(0, 0, 0);font-family: '맑은 고딕', 'Malgun Gothic', 돋움, Dotum;font-size: 12px;font-style: normal;font-variant-ligatures: normal;ont-variant-caps: normal; font-weight: 400;letter-spacing: normal;orphans: 2;text-indent: 0px;text-transform: none;widows: 2;word-spacing: 0px; -webkit-text-stroke-width: 0px;white-space: normal;text-decoration-thickness: initial;text-decoration-style: initial;text-decoration-color: initial;display: block; vertical-align: top;margin: 0px auto;text-align: center;" width="100%" height="100%" data-no-retina="" /></div></div>
+                            <div style="position: relative" class="edb-img-tag-w html" ><div style=" width: 100%;height: 100%;position: relative;"><img data-fr-image-pasted="true" src="../assets/en/img/product_detail/keyin_ha/keyin_ha_5.jpg"   result="success" name="keyin_ha_5.jpg"  size="950px/120px" filesize="2,29 kB" error="" style=" max-width: 100%; color: rgb(0, 0, 0);font-family: '맑은 고딕', 'Malgun Gothic', 돋움, Dotum;font-size: 12px;font-style: normal;font-variant-ligatures: normal;ont-variant-caps: normal; font-weight: 400;letter-spacing: normal;orphans: 2;text-indent: 0px;text-transform: none;widows: 2;word-spacing: 0px; -webkit-text-stroke-width: 0px;white-space: normal;text-decoration-thickness: initial;text-decoration-style: initial;text-decoration-color: initial;display: block; vertical-align: top;margin: 0px auto;text-align: center;" width="100%" height="100%" data-no-retina="" /></div></div>
+                            <div style="position: relative" class="edb-img-tag-w html" ><div style=" width: 100%;height: 100%;position: relative;"><img data-fr-image-pasted="true" src="../assets/en/img/product_detail/keyin_ha/keyin_ha_6.jpg"   result="success" name="keyin_ha_6.jpg"  size="950px/120px" filesize="2,29 kB" error="" style=" max-width: 100%; color: rgb(0, 0, 0);font-family: '맑은 고딕', 'Malgun Gothic', 돋움, Dotum;font-size: 12px;font-style: normal;font-variant-ligatures: normal;ont-variant-caps: normal; font-weight: 400;letter-spacing: normal;orphans: 2;text-indent: 0px;text-transform: none;widows: 2;word-spacing: 0px; -webkit-text-stroke-width: 0px;white-space: normal;text-decoration-thickness: initial;text-decoration-style: initial;text-decoration-color: initial;display: block; vertical-align: top;margin: 0px auto;text-align: center;" width="100%" height="100%" data-no-retina="" /></div></div>
+                            <div style="position: relative" class="edb-img-tag-w html" ><div style=" width: 100%;height: 100%;position: relative;"><img data-fr-image-pasted="true" src="../assets/en/img/product_detail/keyin_ha/keyin_ha_7.jpg"   result="success" name="keyin_ha_7.jpg"  size="950px/120px" filesize="2,29 kB" error="" style=" max-width: 100%; color: rgb(0, 0, 0);font-family: '맑은 고딕', 'Malgun Gothic', 돋움, Dotum;font-size: 12px;font-style: normal;font-variant-ligatures: normal;ont-variant-caps: normal; font-weight: 400;letter-spacing: normal;orphans: 2;text-indent: 0px;text-transform: none;widows: 2;word-spacing: 0px; -webkit-text-stroke-width: 0px;white-space: normal;text-decoration-thickness: initial;text-decoration-style: initial;text-decoration-color: initial;display: block; vertical-align: top;margin: 0px auto;text-align: center;" width="100%" height="100%" data-no-retina="" /></div></div>
+
+                            <div
+                              style="
+                                display: block;
+                                content: ' ';
+                                height: 100px !important;
+                              "
+                            ></div>
+                          </div>
+                        </div>
+                        <!-- //상품상세정보 -->
+                      </div>
+                      <!-- 상품 정보 끝 -->
+                    </div>
+                  </div>
+                </div>
+                <!-- 하단 상품 정보 E -->
+              </div>
+            </div>
+          </section>
+          <!-- 컨텐츠 끝 -->
+        </div>
+      </div>
+      <style>
+        #top_bottom_wrap {
+          z-index: 99;
+        }
+        @media (min-width: 768px) {
+          .footer_pc {
+            display: block;
+          }
+          .footer_mo {
+            display: none;
+          }
+        }
+        @media (max-width: 768px) {
+          .logo_m {
+            width: 30% !important;
+            padding-bottom: 1.2%;
+          }
+          .footer_pc {
+            display: none;
+          }
+          .footer_mo {
+            display: block;
+          }
+        }
+      </style>
+
+      <div id="top_bottom_wrap">
+        <div id="top_top">
+          <a href="#menulink" class="inner-link"
+            ><img
+              src="../assets/en/img/quick_top.png"
+              alt="scroll top"
+              class="scroll-top-arrow"
+          /></a>
+        </div>
+        <div id="bottom_bottom">
+          <a href="#footerlink" class="inner-link"
+            ><img src="../assets/en/img/quick_bottom.png" alt="scroll bottom"
+          /></a>
+        </div>
+      </div>
+
+      <!-- start footer -->
+      <footer
+        class="footer-modern-dark bg-extra-dark-gray padding-five-tb sm-padding-30px-tb"
+        id="footerlink"
+      >
+        <div
+          class="footer-widget-area padding-40px-bottom sm-padding-50px-bottom"
+        >
+          <div class="container">
+            <div
+              class="row align-items-center"
+              style="align-items: flex-start !important"
+            >
+              <!-- start slogan -->
+              <div
+                class="col-lg-3 text-center text-md-start md-margin-three-bottom sm-margin-20px-bottom"
+              >
+                <img
+                  class="logo_m logo_p"
+                  src="../assets/en/img/raonark-logo1.png"
+                  style="width: 50%"
+                />
+              </div>
+              <!-- end slogan -->
+              <!-- start contact information -->
+              <div
+                class="col-lg-5 col-md-6 text-center text-md-start font-size-16 sm-font-size-14 sm-margin-20px-bottom text-white"
+              >
+                <span
+                  class="d-block margin-5px-bottom sm-margin-20px-bottom"
+                  module="Layout_footer"
+                  > A-1608 1609 Halla One&One Tower 101, Gasan digital 2-ro, Geumcheon-gu, Seoul, Republic of Korea</span
+                >
+                <a
+                  href="mailto:sales@raonark.com"
+                  title="sales@raonark.com"
+                  class="text-link-white-2"
+                  ><i
+                    class="d-inline fa fa-envelope margin-5px-right font-size-14 mobile"
+                  ></i>
+                  sales@raonark.com</a
+                >
+              </div>
+              <!-- end contact information -->
+              <!-- start social media -->
+              <!--div class="col-lg-1 col-md-6 social-style-2 text-center text-md-start text-link-white-2">
+                    <span module="Layout_LogoBottom">
+                        <a href="./index.html" class="text-white text-extra-large">{$mall_name}</a>
+                    </span>
+                    <div class="social-icon-style-8">
+                        <ul class="text-small ntm-font margin-20px-top sm-no-margin-bottom text-uppercase p-0 mb-0 list-unstyled">
+                            <li class="d-inline-block margin-10px-right"><a href="./shopinfo/company.html">회사소개</a></li>
+                            <li class="d-inline-block margin-10px-right"><a href="./member/agreement.html">이용약관</a></li>
+                            <li class="d-inline-block margin-10px-right"><a href="./member/privacy.html">개인정보처리방침</a></li>
+                            <li class="d-inline-block"><a href="./shopinfo/guide.html">이용안내</a></li>
+                        </ul>
+                    </div>
+                </div-->
+              <!-- end social media -->
+              <!-- start social media -->
+              <div
+                class="col-lg-4 col-md-6 social-style-2 text-center text-md-end text-link-white-2"
+                style="display: none"
+              >
+                <a
+                  href="./board/urgency/urgency.html"
+                  class="btn btn-white btn-large align-top sm-margin-20px-top"
+                  target="_self"
+                  >Contact us</a
+                >
+              </div>
+              <!-- end social media -->
+            </div>
+          </div>
+        </div>
+        <div class="container" module="Layout_footer">
+          <!-- start copyright -->
+          <div
+            class="footer-bottom border-top border-color-medium-dark-gray text-999 padding-40px-top sm-padding-30px-top"
+          >
+            <div
+              class="row align-items-center"
+              style="align-items: flex-start !important"
+            >
+            <div class="col-md-8 text-md-start text-center text-small">
+              Company Name : RAONARK Co.,Ltd ㅣ CEO : Minghi Koo <br />
+              Business registration No : 348-87-01843 | E-commerce registration No :
+              2021-SeoulGeumcheon-1060<br />
+              Address : A-1608 1609 Halla One&One Tower 101, Gasan digital 2-ro, Geumcheon-gu, Seoul, Republic of Korea,<br class="mobile" />
+              <br />
+              Customer support : sales@raonark.com 
+              <br class="mobile" />
+              Business Hours: Mon-Fri 09:00-18:00, Lunch Break 12:00-13:00)
+            </div>
+            <div class="col-md-4 text-md-end text-center text-small">
+              &copy; 2021 RAONARK. ALL RIGHT RESERVED.
+            </div>
+            </div>
+          </div>
+          <!-- end copyright -->
+        </div>
+      </footer>
+      <!-- end footer -->
+    </div>
+  </body>
+</html>
