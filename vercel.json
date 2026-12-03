@@ -2,24 +2,55 @@
   "cleanUrls": true,
   "trailingSlash": false,
   "rewrites": [
-    { "source": "/blog", "destination": "/api/blog" },
-    { "source": "/blog/category/:slug", "destination": "/api/blog?category=:slug" },
-    { "source": "/blog/author/:slug", "destination": "/api/blog?author=:slug" },
-    { "source": "/blog/tag/:slug", "destination": "/api/blog?tag=:slug" },
-    { "source": "/blog/:slug", "destination": "/api/blog-post?slug=:slug" },
-    { "source": "/sitemap.xml", "destination": "/api/sitemap" },
-    { "source": "/rss.xml", "destination": "/api/rss" }
+    {
+      "source": "/blog",
+      "destination": "/api/blog"
+    },
+    {
+      "source": "/blog/category/:slug",
+      "destination": "/api/blog?category=:slug"
+    },
+    {
+      "source": "/blog/author/:slug",
+      "destination": "/api/blog?author=:slug"
+    },
+    {
+      "source": "/blog/tag/:slug",
+      "destination": "/api/blog?tag=:slug"
+    },
+    {
+      "source": "/blog/:slug",
+      "destination": "/api/blog-post?slug=:slug"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/api/sitemap"
+    },
+    {
+      "source": "/rss.xml",
+      "destination": "/api/rss"
+    }
   ],
   "redirects": [
     {
       "source": "/",
-      "has": [{ "type": "host", "value": "www.keyin.ae" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.keyin.ae"
+        }
+      ],
       "destination": "https://keyin.ae/",
       "permanent": true
     },
     {
       "source": "/:path+",
-      "has": [{ "type": "host", "value": "www.keyin.ae" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.keyin.ae"
+        }
+      ],
       "destination": "https://keyin.ae/:path+",
       "permanent": true
     },
@@ -47,6 +78,26 @@
       "source": "/index.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/smart-lock-vs-traditional-lock-dubai.html",
+      "destination": "/smart-lock-vs-traditional-lock-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/fire-rated-smart-lock-guide.html",
+      "destination": "/fire-rated-smart-lock-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/smart-lock-installation-guide-dubai.html",
+      "destination": "/smart-lock-installation-guide-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/keyin-vs-competitors.html",
+      "destination": "/keyin-vs-competitors",
+      "statusCode": 301
     }
   ],
   "headers": [
