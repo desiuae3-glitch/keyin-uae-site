@@ -18,6 +18,10 @@ const STATIC_PAGES = [
   { path: '/fire-rated-door-lock-uae', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-01' },
   { path: '/facts', priority: '0.75', changefreq: 'monthly', lastmod: '2026-12-01' },
   { path: '/faq', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-01' },
+  { path: '/smart-lock-vs-traditional-lock-dubai', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-02' },
+  { path: '/fire-rated-smart-lock-guide', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-02' },
+  { path: '/smart-lock-installation-guide-dubai', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-02' },
+  { path: '/keyin-vs-competitors', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-02' },
 ];
 
 function blogRouteToPath(route) {
