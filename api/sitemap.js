@@ -21,7 +21,6 @@ const STATIC_PAGES = [
   { path: '/smart-lock-vs-traditional-lock-dubai', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-02' },
   { path: '/fire-rated-smart-lock-guide', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-02' },
   { path: '/smart-lock-installation-guide-dubai', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-02' },
-  { path: '/keyin-vs-competitors', priority: '0.8', changefreq: 'monthly', lastmod: '2026-12-02' },
 ];
 
 function blogRouteToPath(route) {
