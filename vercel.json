@@ -98,6 +98,26 @@
       "source": "/keyin-vs-competitors.html",
       "destination": "/keyin-vs-competitors",
       "statusCode": 301
+    },
+    {
+      "source": "/fire-rated-smart-lock-dubai.html",
+      "destination": "/fire-rated-smart-lock-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/face-recognition-door-lock-uae.html",
+      "destination": "/face-recognition-door-lock-uae",
+      "statusCode": 301
+    },
+    {
+      "source": "/smart-lock-hotel-office-dubai.html",
+      "destination": "/smart-lock-hotel-office-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/smart-lock-price-guide-uae.html",
+      "destination": "/smart-lock-price-guide-uae",
+      "statusCode": 301
     }
   ],
   "headers": [
