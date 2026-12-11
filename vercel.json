@@ -55,6 +55,16 @@
       "permanent": true
     },
     {
+      "source": "/seo-competitor-ranking-report",
+      "destination": "/best-smart-door-lock-dubai",
+      "statusCode": 301
+    },
+    {
+      "source": "/seo-competitor-ranking-report.html",
+      "destination": "/best-smart-door-lock-dubai",
+      "statusCode": 301
+    },
+    {
       "source": "/keyin-l.html",
       "destination": "/keyin-l",
       "permanent": true
