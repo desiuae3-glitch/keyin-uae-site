@@ -24,7 +24,7 @@ const STATIC_PAGES = [
   { path: '/fire-rated-smart-lock-dubai', priority: '0.9', changefreq: 'monthly', lastmod: '2026-12-06' },
   { path: '/face-recognition-door-lock-uae', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-06' },
   { path: '/smart-lock-hotel-office-dubai', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-06' },
-  { path: '/smart-lock-price-guide-uae', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-19' },
+  { path: '/smart-lock-price-guide-uae', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-22' },
 ];
 
 function blogRouteToPath(route) {
