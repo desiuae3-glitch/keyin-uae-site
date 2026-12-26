@@ -28,7 +28,9 @@ const STATIC_PAGES = [
     { path: '/access-control-dubai', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-26' },
     { path: '/hotel-door-lock-system', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-26' },
     { path: '/card-access-door-lock', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-26' },
-  ];
+      { path: '/smart-lock-glass-door', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-26' },
+      { path: '/smart-lock-main-door', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-26' },
+    ];
 
 function blogRouteToPath(route) {
   switch (route.type) {
