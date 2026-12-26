@@ -25,7 +25,10 @@ const STATIC_PAGES = [
   { path: '/face-recognition-door-lock-uae', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-06' },
   { path: '/smart-lock-hotel-office-dubai', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-06' },
   { path: '/smart-lock-price-guide-uae', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-22' },
-];
+    { path: '/access-control-dubai', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-26' },
+    { path: '/hotel-door-lock-system', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-26' },
+    { path: '/card-access-door-lock', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-26' },
+  ];
 
 function blogRouteToPath(route) {
   switch (route.type) {
