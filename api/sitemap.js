@@ -29,6 +29,7 @@ const STATIC_PAGES = [
     { path: '/hotel-door-lock-system', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-26' },
     { path: '/card-access-door-lock', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-26' },
       { path: '/smart-lock-glass-door', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-26' },
+      { path: '/biometric-door-lock-dubai', lastmod: '2026-12-27', priority: 0.8 },
       { path: '/smart-lock-main-door', priority: '0.85', changefreq: 'monthly', lastmod: '2026-12-26' },
     ];
 
